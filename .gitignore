@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# Flask
+instance/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables
+.env
